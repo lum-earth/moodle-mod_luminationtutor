@@ -19,7 +19,7 @@ Questions and the document are sent to the AI Tutor API. Students' names and ema
 - Moodle 5.0 or later
 - The Lumination AI Provider (`aiprovider_lumination`), set up with an AI Tutor API key under **Site administration > AI > AI providers**. It holds the key for all Lumination AI plugins.
 
-Each question spends AI Tutor credits. New AI Tutor accounts get $20 of free credits. Register at https://ai-tutor.ai and create a key at https://ai-tutor.ai/dashboard/api.
+Each question spends AI Tutor credits. New AI Tutor keys include trial credits. More credits are sold as packs on this plugin's Moodle Marketplace page (https://marketplace.moodle.com/plugins/mod_luminationtutor) and are added to the AI Tutor account that uses the buyer's email. Register at https://ai-tutor.ai and create a key at https://ai-tutor.ai/dashboard/api.
 
 ## Other Lumination AI plugins
 

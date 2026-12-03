@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.1.2 (2026-12-03)
+
+- Credits are now sold as packs on the Moodle Marketplace page; messages and docs that pointed to buying credits on ai-tutor.ai now point there.
+
 ## v0.1.1 (2026-10-23)
 
 - Adds `db/upgrade.php`, which the Moodle Marketplace requires for activity modules. No other changes; v0.1.0 was not published.
